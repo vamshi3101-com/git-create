@@ -1,1 +1,2 @@
-# Git Testing File
+Git Testing File
+I am Learning Git Today
